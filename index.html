@@ -1,35 +1,46 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Apps de Carlos Cacau</title>
-  <style>
-    :root { --primaria: #4f46e5; --texto: #1f2937; --suave: #6b7280; --fundo: #f4f6fb; --cartao: #fff; }
-    @media (prefers-color-scheme: dark) {
-      :root { --primaria: #a5b4fc; --texto: #e5e7eb; --suave: #94a3b8; --fundo: #0f172a; --cartao: #1e293b; }
-    }
-    body { margin: 0; font: 16px/1.6 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; background: var(--fundo); color: var(--texto); }
-    main { max-width: 760px; margin: 0 auto; padding: 32px 16px; }
-    h1 { font-size: 1.5rem; }
-    .app { display: flex; gap: 16px; align-items: center; background: var(--cartao); border-radius: 16px; padding: 16px; }
-    .app img { width: 72px; height: 72px; border-radius: 18px; }
-    .app h2 { margin: 0; font-size: 1.1rem; }
-    .app p { margin: 2px 0 6px; color: var(--suave); }
-    a { color: var(--primaria); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Cacau Desenvolvimento de Software</title>
+<meta name="description" content="Desenvolvimento de softwares e aplicativos: soluções simples, úteis e bem-feitas.">
+<style>
+:root{--bg:#f7f8fb;--card:#fff;--text:#1c2333;--muted:#586178;--accent:#2449c7;--line:#e2e6ef}
+@media (prefers-color-scheme:dark){:root{--bg:#10131b;--card:#181d29;--text:#e8ebf3;--muted:#a3abc0;--accent:#8ea8ff;--line:#2a3142}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,header,footer{max-width:760px;margin:0 auto;padding:0 20px}
+header{padding-top:64px;padding-bottom:24px}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin:0 0 12px}
+h1 span{display:block;font-size:.45em;color:var(--accent);margin-top:8px}
+h2{font-size:1.3rem;margin:40px 0 12px}
+p{margin:0 0 12px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card h3{margin:0 0 6px}
+a{color:var(--accent)}
+footer{margin-top:56px;padding-top:20px;padding-bottom:32px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+</style>
 </head>
 <body>
+<header>
+  <h1>Carlos Cacau<span>Desenvolvimento de Software</span></h1>
+  <p>Criamos softwares e aplicativos simples, úteis e bem-feitos, para resolver problemas do dia a dia.</p>
+</header>
 <main>
-  <h1>Apps de Carlos Cacau</h1>
-  <div class="app">
-    <img src="vez-de-quem/icone.png" alt="Ícone do app Vez de quem?" />
-    <div>
-      <h2>Vez de quem? Sorteio de alunos</h2>
-      <p>Sorteio de alunos e formação de grupos para professores.</p>
-      <a href="vez-de-quem/privacidade.html">Política de privacidade</a>
-    </div>
-  </div>
+  <h2>Aplicativos</h2>
+  <article class="card">
+    <img src="vez-de-quem/icone.png" alt="Ícone do app Vez de quem?" width="72" height="72" style="border-radius:18px">
+    <h3>Vez de quem? Sorteio de alunos</h3>
+    <p>Aplicativo Android para professores sortearem alunos e formarem grupos em sala de aula.</p>
+    <a href="vez-de-quem/privacidade.html">Política de privacidade</a>
+  </article>
+
+  <h2>Contato</h2>
+  <p>Dúvidas, suporte ou propostas: <a href="mailto:carloscacausoftware@gmail.com">carloscacausoftware@gmail.com</a></p>
 </main>
+<footer>
+  Carlos Cacau Desenvolvimento de Software é o nome fantasia de Oliveira Desenvolvimento de Software LTDA.
+</footer>
 </body>
 </html>
